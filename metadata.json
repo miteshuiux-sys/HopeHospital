@@ -1,0 +1,6 @@
+{
+  "name": "Hope Hospital",
+  "description": "Official website homepage for Hope Multispecialty Hospital Himatnagar with clinical specialties, facilities, patient journey, and appointments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
